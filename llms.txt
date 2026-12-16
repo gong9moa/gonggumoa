@@ -86,6 +86,7 @@
 - [담백하루 공구 일정](https://gonggumoa.com/gonggu/%EB%8B%B4%EB%B0%B1%ED%95%98%EB%A3%A8/): 진행 중·예정 5건
 - [터블 공구 일정](https://gonggumoa.com/gonggu/%ED%84%B0%EB%B8%94/): 진행 중·예정 5건
 - [모찌당 공구 일정](https://gonggumoa.com/gonggu/%EB%AA%A8%EC%B0%8C%EB%8B%B9/): 진행 중·예정 5건
+- [하베브릭스 공구 일정](https://gonggumoa.com/gonggu/%ED%95%98%EB%B2%A0%EB%B8%8C%EB%A6%AD%EC%8A%A4/): 진행 중·예정 5건
 - [탁가온 공구 일정](https://gonggumoa.com/gonggu/%ED%83%81%EA%B0%80%EC%98%A8/): 진행 중·예정 4건
 - [푸른들 공구 일정](https://gonggumoa.com/gonggu/%ED%91%B8%EB%A5%B8%EB%93%A4/): 진행 중·예정 4건
 - [아넬라 공구 일정](https://gonggumoa.com/gonggu/%EC%95%84%EB%84%AC%EB%9D%BC/): 진행 중·예정 4건
@@ -101,7 +102,6 @@
 - [대발이 공구 일정](https://gonggumoa.com/gonggu/%EB%8C%80%EB%B0%9C%EC%9D%B4/): 진행 중·예정 4건
 - [무드앤스 공구 일정](https://gonggumoa.com/gonggu/%EB%AC%B4%EB%93%9C%EC%95%A4%EC%8A%A4/): 진행 중·예정 4건
 - [리라그루브 공구 일정](https://gonggumoa.com/gonggu/%EB%A6%AC%EB%9D%BC%EA%B7%B8%EB%A3%A8%EB%B8%8C/): 진행 중·예정 4건
-- [하베브릭스 공구 일정](https://gonggumoa.com/gonggu/%ED%95%98%EB%B2%A0%EB%B8%8C%EB%A6%AD%EC%8A%A4/): 진행 중·예정 4건
 - [크렛 공구 일정](https://gonggumoa.com/gonggu/%ED%81%AC%EB%A0%9B/): 진행 중·예정 3건
 - [샤크 공구 일정](https://gonggumoa.com/gonggu/%EC%83%A4%ED%81%AC/): 진행 중·예정 3건
 - [두리 공구 일정](https://gonggumoa.com/gonggu/%EB%91%90%EB%A6%AC/): 진행 중·예정 3건
